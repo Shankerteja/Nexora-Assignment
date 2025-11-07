@@ -8,6 +8,20 @@ A full-stack e-commerce cart application built with React, Express, and MongoDB.
 - **Backend**: Node.js + Express + Mongoose (MongoDB)
 - **Database**: MongoDB (Local or Atlas)
 
+
+<img width="1648" height="833" alt="image" src="https://github.com/user-attachments/assets/bd496124-45e6-4626-9ca4-898c110800dd" />
+
+<img width="1664" height="861" alt="image" src="https://github.com/user-attachments/assets/3de549ed-17f3-4860-8730-378c4973ebfb" />
+
+<img width="1822" height="869" alt="image" src="https://github.com/user-attachments/assets/6484ace9-5864-4eef-8e4a-9677596c8c69" />
+
+
+
+
+
+
+
+
 ## 📁 Project Structure
 
 ```
